@@ -1,10 +1,10 @@
 {
   "app_id": "m-tool-get-code",
   "title": "M Tool Get Code",
-  "version": "1.0.15",
+  "version": "1.0.16",
   "enabled": true,
-  "download_url": "https://github.com/panhakoko221-stack/Panha-Tool-Updates/releases/download/m-tool-get-code-v1.0.15/M_Tool_Get_Code_v1.0.15.zip",
-  "sha256": "aa2df4baca5e816a6c2a8449ad5db980e7e53e81295d4ecd79ad774ea8bc09fc",
+  "download_url": "https://github.com/panhakoko221-stack/Panha-Tool-Updates/releases/download/m-tool-get-code-v1.0.16/M_Tool_Get_Code_v1.0.16.zip",
+  "sha256": "6c1a3d281e08949afecfd7d3f0aa547ba8cf1ada94e96047de687eb206226256",
   "author": "Theara",
   "release_date": "2027-01-01",
   "mandatory": false,
