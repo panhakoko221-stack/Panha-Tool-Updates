@@ -1,12 +1,12 @@
 {
   "app_id": "m-tool-get-code",
   "title": "M Tool Get Code",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "enabled": true,
-  "download_url": "https://github.com/panhakoko221-stack/Panha-Tool-Updates/releases/download/m-tool-get-code-v1.0.14/M_Tool_Get_Code_v1.0.14.zip",
-  "sha256": "854bb7bed4ac9daa2e7e9df867bc41d538a20cf5b31cc267a675d7ce21aa42f7",
+  "download_url": "https://github.com/panhakoko221-stack/Panha-Tool-Updates/releases/download/m-tool-get-code-v1.0.15/M_Tool_Get_Code_v1.0.15.zip",
+  "sha256": "aa2df4baca5e816a6c2a8449ad5db980e7e53e81295d4ecd79ad774ea8bc09fc",
   "author": "Theara",
-  "release_date": "2026-11-16",
+  "release_date": "2027-01-01",
   "mandatory": false,
   "changelog": "- Enhanced live auto-updater with robust file lock release and robocopy engine\n- Fixed live update file replacement for all client PCs\n- Support legacy binary name discovery and multi-instance termination"
 }
